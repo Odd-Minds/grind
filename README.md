@@ -8,7 +8,7 @@
 
 Real hours, honest screenshots, approvals in chat — and a privacy contract it actually keeps.
 
-[Changelog](https://timo.emiactech.com/changelog) · [Releases](https://github.com/RelicWave-Technologies/grind/releases) · macOS + Windows
+[Changelog](https://timo.emiactech.com/changelog) · [Releases](https://github.com/Odd-Minds/grind/releases) · macOS + Windows
 
 </div>
 
@@ -72,7 +72,7 @@ Managers get the workspace at a glance. Everyone else gets their own day, minute
 
 ## Stack
 
-- **Desktop agent** — Electron 31 + TypeScript
+- **Desktop agent** — Electron 33 + TypeScript
 - **API** — Express + Prisma + PostgreSQL
 - **Dashboard** — React + Vite + TanStack Router/Query
 - **Monorepo** — pnpm workspaces + Turborepo
@@ -133,6 +133,6 @@ pnpm dev
 
 ## Status & license
 
-Timo is built for internal use at EMIAC and is in **private beta** (`0.0.2-beta.28`). The source is public for transparency and reference.
+Timo is built for internal use at EMIAC and is in **private beta** (`0.0.2-beta.39`). The source is public for transparency and reference.
 
 **No license is currently granted.** Without a `LICENSE` file, default copyright applies — all rights reserved. If you'd like to use, fork or contribute to Timo, please open an issue first.
